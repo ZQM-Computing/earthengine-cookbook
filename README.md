@@ -32,6 +32,8 @@ Developers who analyze satellite imagery at planetary scale without downloading 
 
 See [docs/installation.md](docs/installation.md) for clean-environment setup, verification, and optional live-tool prerequisites.
 
+See also [Image collections and export validation](docs/image-collections-and-export-validation.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
